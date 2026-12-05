@@ -1,0 +1,66 @@
+[
+  {
+    "id": "update-001",
+    "category": "AI",
+    "title": "Model Context Protocol (MCP) specification for AI tool integration",
+    "url": "https://modelcontextprotocol.io/",
+    "source": "MCP Specification",
+    "verified": true
+  },
+  {
+    "id": "update-002",
+    "category": "Cybersecurity",
+    "title": "OWASP Top 10 2026 release candidate for community review",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "source": "OWASP Foundation",
+    "verified": false
+  },
+  {
+    "id": "update-003",
+    "category": "Web Development",
+    "title": "CSS Anchor Positioning now supported in all major browsers",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/anchor-positioning",
+    "source": "MDN Web Docs",
+    "verified": false
+  },
+  {
+    "id": "update-004",
+    "category": "AI",
+    "title": "Local LLM inference optimization with llama.cpp",
+    "url": "https://github.com/ggerganov/llama.cpp",
+    "source": "llama.cpp Repository",
+    "verified": true
+  },
+  {
+    "id": "update-005",
+    "category": "Open Source",
+    "title": "Rust-based Leptos web framework reaches 1.0 stable",
+    "url": "https://github.com/leptos-rs/leptos",
+    "source": "GitHub Releases",
+    "verified": false
+  },
+  {
+    "id": "update-006",
+    "category": "AI",
+    "title": "LangGraph framework for building stateful AI agents",
+    "url": "https://github.com/langchain-ai/langgraph",
+    "source": "LangChain Blog",
+    "verified": true
+  },
+  {
+    "id": "update-007",
+    "category": "Security",
+    "title": "NIST NVD vulnerability database for CVE tracking",
+    "url": "https://nvd.nist.gov/",
+    "source": "NIST",
+    "verified": true
+  },
+  {
+    "id": "update-008",
+    "category": "Web Development",
+    "title": "View Transitions API for multi-page applications baseline status",
+    "url": "https://developer.chrome.com/docs/web-platform/view-transitions/",
+    "source": "Chrome Developers",
+    "verified": true
+  }
+]
